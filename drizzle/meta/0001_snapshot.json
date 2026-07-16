@@ -1,5 +1,5 @@
 {
-  "id": "572774ac-3a62-4044-8211-9a2d7a175f6c",
+  "id": "6ba05c91-48f8-43a2-a70a-c5c81c36a854",
   "prevId": "0e630cc4-dae0-424c-9314-56010d539b86",
   "version": "7",
   "dialect": "postgresql",
@@ -238,18 +238,6 @@
           "primaryKey": false,
           "notNull": true,
           "default": "now()"
-        },
-        "read_at": {
-          "name": "read_at",
-          "type": "timestamp with time zone",
-          "primaryKey": false,
-          "notNull": false
-        },
-        "dismissed_at": {
-          "name": "dismissed_at",
-          "type": "timestamp with time zone",
-          "primaryKey": false,
-          "notNull": false
         }
       },
       "indexes": {},
@@ -340,6 +328,34 @@
           "primaryKey": false,
           "notNull": true,
           "default": "now()"
+        },
+        "quiet_start": {
+          "name": "quiet_start",
+          "type": "time",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'21:00:00'"
+        },
+        "quiet_end": {
+          "name": "quiet_end",
+          "type": "time",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'08:00:00'"
+        },
+        "max_daily_sms": {
+          "name": "max_daily_sms",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 20
+        },
+        "notifications_paused": {
+          "name": "notifications_paused",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true,
+          "default": false
         }
       },
       "indexes": {},
